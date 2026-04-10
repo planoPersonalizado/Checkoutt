@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Valentier — Escolha Seu Plano e Comece a Emagrecer Hoje</title>
+  <meta name="description" content="Plano alimentar 100% personalizado. Mais de 10.000 pessoas já transformaram o corpo com o Valentier. Comece hoje com garantia de 30 dias." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="checkout.css" />
+</head>
+
+<body>
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+
+  <!-- URGENCY BAR -->
+  <div class="urgency-bar" id="urgencyBar">
+    <span>⚠️ Oferta especial expira em:</span>
+    <span class="timer" id="countdown">15:00</span>
+    <span>— Garanta o seu desconto agora!</span>
+  </div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo">
+      <span class="logo-leaf">🌿</span>Valentier
+    </div>
+  </header>
+
+  <div class="page-content">
+
+    <!-- HERO -->
+    <section class="hero reveal">
+      <div class="hero-badge">✦ Método comprovado por 10.000+ pessoas</div>
+      <h1>Escolha seu plano e<br /><span>comece a emagrecer hoje</span></h1>
+      <p>Mais de <strong>10.000 pessoas</strong> já transformaram o corpo com o Valentier.<br />
+        Resultados reais, método 100% personalizado para você.</p>
+    </section>
+
+    <!-- PLANS + BENEFITS + CTA -->
+    <section class="section">
+
+      <!-- PLAN CARDS -->
+      <div class="plans-grid reveal" id="plansGrid">
+
+        <!-- MENSAL -->
+        <div class="plan-card" id="cardMensal" onclick="selectPlan('mensal')" role="button" tabindex="0" aria-label="Selecionar Plano Mensal">
+          <div class="plan-check" id="checkMensal">✓</div>
+          <div class="plan-name">PLANO MENSAL</div>
+          <div class="plan-price"><sup>R$</sup>19<sup>,90</sup></div>
+          <div class="plan-period">por mês · cobrado mensalmente</div>
+        </div>
+
+        <!-- ANUAL -->
+        <div class="plan-card popular selected" id="cardAnual" onclick="selectPlan('anual')" role="button" tabindex="0" aria-label="Selecionar Plano Anual">
+          <div class="plan-check" id="checkAnual" style="background:var(--g1);border-color:var(--g1);color:var(--dark);">✓</div>
+          <div class="plan-badge">MAIS POPULAR ⭐</div>
+          <div class="plan-name">PLANO ANUAL</div>
+          <div class="plan-price"><sup>R$</sup>97</div>
+          <div class="plan-period">por ano · equivale a R$8,08/mês</div>
+          <div class="plan-savings">💚 Economize R$141 por ano</div>
+        </div>
+
+      </div>
+
+      <!-- BENEFITS -->
+      <div class="benefits reveal">
+        <div class="benefits-title">✦ O que está incluso no seu plano</div>
+        <ul>
+          <li>
+            <span class="check-icon">✓</span>
+            <span>Plano alimentar <strong>100% personalizado</strong> para o seu corpo e objetivos</span>
+          </li>
+          <li>
+            <span class="check-icon">✓</span>
+            <span><strong>Sem passar fome</strong> — receitas saborosas e saciantes</span>
+          </li>
+          <li>
+            <span class="check-icon">✓</span>
+            <span><strong>Resultado desde a primeira semana</strong> garantido</span>
+          </li>
+          <li>
+            <span class="check-icon">✓</span>
+            <span><strong>Acesso imediato</strong> após a confirmação do pagamento</span>
+          </li>
+          <li>
+            <span class="check-icon">✓</span>
+            <span><strong>Suporte incluído</strong> — equipe pronta para te ajudar</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- CTA -->
+      <div class="cta-wrapper reveal">
+        <a href="#" class="cta-btn" id="ctaBtn" onclick="handleCTA(event)">
+          QUERO MEU PLANO AGORA →
+        </a>
+        <p class="cta-sub">🔓 Clique e seja direcionado ao checkout seguro</p>
+      </div>
+
+      <!-- TRUST BAR -->
+      <div class="trust-bar reveal">
+        <div class="trust-item"><span class="icon">🔒</span> Pagamento 100% seguro</div>
+        <div class="trust-divider"></div>
+        <div class="trust-item"><span class="icon">🛡️</span> 30 dias de garantia</div>
+        <div class="trust-divider"></div>
+        <div class="trust-item"><span class="icon">⭐</span> 4,9/5 · mais de 10.000 avaliações</div>
+      </div>
+
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- TESTIMONIALS -->
+    <section class="section">
+      <div class="section-heading reveal">
+        <h2>Resultados reais de quem já começou</h2>
+        <p>Veja o que as pessoas estão dizendo sobre o Valentier</p>
+      </div>
+
+      <div class="testimonials-grid">
+
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">★★★★★</div>
+          <div class="testimonial-result">🔥 Perdeu 8kg em 3 semanas</div>
+          <p class="testimonial-text">"Nunca imaginei que ia conseguir emagrecer tão rápido. O plano é fácil de seguir e as receitas são deliciosas. Já estou na segunda semana e não sinto fome!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar avatar-1">A</div>
+            <div class="author-info">
+              <div class="author-name">Ana Lima</div>
+              <div class="author-meta">34 anos · São Paulo, SP</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">★★★★★</div>
+          <div class="testimonial-result">🔥 Perdeu 12kg em 6 semanas</div>
+          <p class="testimonial-text">"Tentei de tudo, mas o Valentier foi diferente. O suporte é incrível e o plano realmente funciona. Recomendo para todo mundo!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar avatar-2">C</div>
+            <div class="author-info">
+              <div class="author-name">Carlos Mendes</div>
+              <div class="author-meta">41 anos · Belo Horizonte, MG</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">★★★★★</div>
+          <div class="testimonial-result">🔥 Perdeu 5kg na primeira semana</div>
+          <p class="testimonial-text">"Na primeira semana já perdi 5kg! Não acreditei quando subi na balança. O método é simples e o app me guia em tudo. Isso mudou minha vida."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar avatar-3">F</div>
+            <div class="author-info">
+              <div class="author-name">Fernanda Costa</div>
+              <div class="author-meta">28 anos · Curitiba, PR</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- FAQ -->
+    <section class="section">
+      <div class="section-heading reveal">
+        <h2>Perguntas frequentes</h2>
+        <p>Tudo o que você precisa saber antes de começar</p>
+      </div>
+
+      <div class="faq-list reveal">
+
+        <div class="faq-item" id="faq0">
+          <button class="faq-question" onclick="toggleFaq(0)" aria-expanded="false">
+            <span>O que é o Valentier e como funciona?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              O Valentier é um aplicativo de dieta completamente personalizado. Após responder um quiz rápido sobre seu corpo, objetivos e estilo de vida, nossa inteligência artificial cria um plano alimentar exclusivo para você — com cardápio, receitas e acompanhamento diário. Simples, eficaz e sem passar fome.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item" id="faq1">
+          <button class="faq-question" onclick="toggleFaq(1)" aria-expanded="false">
+            <span>Como funciona a garantia de 30 dias?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Você tem 30 dias a partir da compra para experimentar o Valentier sem riscos. Se por qualquer motivo não ficar satisfeito, basta entrar em contato com nosso suporte e devolvemos 100% do seu dinheiro, sem perguntas, sem burocracia. Sua satisfação é nossa prioridade.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item" id="faq2">
+          <button class="faq-question" onclick="toggleFaq(2)" aria-expanded="false">
+            <span>Posso cancelar quando quiser?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Sim! Você pode cancelar sua assinatura a qualquer momento, sem multa e sem complicação. O cancelamento é feito diretamente pelo app ou pelo suporte. Se escolher o plano anual, você terá acesso durante todo o período pago. Sem letras miúdas.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item" id="faq3">
+          <button class="faq-question" onclick="toggleFaq(3)" aria-expanded="false">
+            <span>Quais formas de pagamento são aceitas?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Aceitamos todas as principais formas de pagamento: cartão de crédito (Visa, Mastercard, Elo, Amex), cartão de débito, PIX e boleto bancário. O pagamento é 100% seguro e processado com criptografia SSL. Após a confirmação, você tem acesso imediato ao seu plano.
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- BOTTOM CTA -->
+    <section class="section">
+      <div class="bottom-cta reveal">
+        <h2>Comece hoje e mude sua vida 🌿</h2>
+        <p>Junte-se a mais de 10.000 pessoas que já transformaram o corpo com o Valentier. Não perca essa oferta especial.</p>
+        <div class="cta-wrapper" style="margin-bottom: 0;">
+          <a href="#" class="cta-btn" style="max-width: 440px;" onclick="handleCTA(event)">
+            QUERO MEU PLANO AGORA →
+          </a>
+          <p class="cta-sub" style="margin-top:8px;">🔒 Pago e seguro · Resultado garantido ou seu dinheiro de volta</p>
+        </div>
+      </div>
+    </section>
+
+  </div><!-- /page-content -->
+
+  <!-- FOOTER -->
+  <footer>
+    <p>
+      © 2024 Valentier. Todos os direitos reservados.<br />
+      <a href="#">Política de Privacidade</a> &nbsp;·&nbsp;
+      <a href="#">Termos de Uso</a> &nbsp;·&nbsp;
+      <a href="#">Suporte</a><br /><br />
+      <span style="font-size:0.72rem;opacity:0.6;">Os resultados podem variar de pessoa para pessoa. O Valentier não substitui orientação médica profissional.</span>
+    </p>
+  </footer>
+
+  <!-- STICKY MOBILE BAR -->
+  <div class="sticky-bar">
+    <a href="#" class="cta-btn" onclick="handleCTA(event)">QUERO MEU PLANO AGORA →</a>
+  </div>
+
+  <script>
+    // ─── COUNTDOWN TIMER ───────────────────────────────────
+    (function () {
+      const STORAGE_KEY = 'valentier_timer_end';
+      const DURATION = 15 * 60 * 1000; // 15 min
+
+      let endTime = parseInt(localStorage.getItem(STORAGE_KEY), 10);
+      if (!endTime || isNaN(endTime) || endTime < Date.now()) {
+        endTime = Date.now() + DURATION;
+        localStorage.setItem(STORAGE_KEY, endTime);
+      }
+
+      const el  = document.getElementById('countdown');
+      const bar = document.getElementById('urgencyBar');
+
+      function update() {
+        const diff = endTime - Date.now();
+        if (diff <= 0) {
+          el.textContent = '00:00';
+          bar.style.background = 'linear-gradient(90deg, #1a1a1a 0%, #2a2a2a 100%)';
+          el.parentNode.querySelector('span:last-child').textContent = '— Oferta encerrada!';
+          return;
+        }
+        const m = Math.floor(diff / 60000);
+        const s = Math.floor((diff % 60000) / 1000);
+        el.textContent = String(m).padStart(2, '0') + ':' + String(s).padStart(2, '0');
+
+        if (diff < 180000) {
+          el.style.color = '#ff5252';
+          el.style.borderColor = 'rgba(255,82,82,0.4)';
+        }
+        requestAnimationFrame(update);
+      }
+      update();
+    })();
+
+    // ─── PLAN SELECTION ────────────────────────────────────
+    let selectedPlan = 'anual';
+
+    function selectPlan(plan) {
+      selectedPlan = plan;
+
+      const cardMensal  = document.getElementById('cardMensal');
+      const cardAnual   = document.getElementById('cardAnual');
+      const checkMensal = document.getElementById('checkMensal');
+      const checkAnual  = document.getElementById('checkAnual');
+
+      if (plan === 'mensal') {
+        cardMensal.classList.add('selected');
+        cardAnual.classList.remove('selected');
+        checkMensal.style.background  = 'var(--g1)';
+        checkMensal.style.borderColor = 'var(--g1)';
+        checkMensal.style.color       = 'var(--dark)';
+        checkAnual.style.background   = '';
+        checkAnual.style.borderColor  = '';
+        checkAnual.style.color        = '';
+      } else {
+        cardAnual.classList.add('selected');
+        cardMensal.classList.remove('selected');
+        checkAnual.style.background   = 'var(--g1)';
+        checkAnual.style.borderColor  = 'var(--g1)';
+        checkAnual.style.color        = 'var(--dark)';
+        checkMensal.style.background  = '';
+        checkMensal.style.borderColor = '';
+        checkMensal.style.color       = '';
+      }
+      updateCTA();
+    }
+
+    function updateCTA() {
+      const btns  = document.querySelectorAll('.cta-btn');
+      const texts = {
+        mensal: 'QUERO O PLANO MENSAL → R$19,90/mês',
+        anual:  'QUERO O PLANO ANUAL → R$97/ano'
+      };
+      btns.forEach(btn => { btn.textContent = texts[selectedPlan]; });
+    }
+
+    // Teclado nas plan cards
+    document.querySelectorAll('.plan-card').forEach(card => {
+      card.addEventListener('keydown', e => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          card.click();
+        }
+      });
+    });
+
+    // ─── CTA HANDLER ───────────────────────────────────────
+    function handleCTA(e) {
+      e.preventDefault();
+      const links = {
+        mensal: 'https://pay.hotmart.com/E105316846M?off=4a7scxx8',
+        anual:  'https://pay.hotmart.com/E105316846M?off=0agk8nzd'
+      };
+      const btn = e.currentTarget;
+      btn.style.transform = 'scale(0.97)';
+      setTimeout(() => {
+        btn.style.transform = '';
+        window.location.href = links[selectedPlan];
+      }, 180);
+    }
+
+    // ─── FAQ ACCORDION ─────────────────────────────────────
+    function toggleFaq(index) {
+      const item   = document.getElementById('faq' + index);
+      const btn    = item.querySelector('.faq-question');
+      const isOpen = item.classList.contains('open');
+
+      document.querySelectorAll('.faq-item').forEach(f => {
+        f.classList.remove('open');
+        f.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+      });
+
+      if (!isOpen) {
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
+      }
+    }
+
+    // ─── SCROLL REVEAL ─────────────────────────────────────
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+    document.querySelectorAll('.reveal').forEach((el, i) => {
+      el.style.transitionDelay = (i * 0.05) + 's';
+      observer.observe(el);
+    });
+
+    // ─── INIT ──────────────────────────────────────────────
+    updateCTA();
+  </script>
+</body>
+
+</html>
